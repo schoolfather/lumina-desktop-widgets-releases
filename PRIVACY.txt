@@ -1,0 +1,106 @@
+Lumina Desktop Widgets — Microsoft Store edition privacy notice
+Publisher: MTD Studio
+Last updated: 2026-12-12
+
+What the app uses
+
+• The app stores preferences (including first-run onboarding choices and display
+  language), widget positions, pinned shortcuts, Pomodoro history and notes on
+  the device in the app's Windows package LocalState.
+• Local `.lumina-pack` Setup Packs imported directly or via the optional `lumina://`
+  protocol handler are validated locally (archive structure, path safety, size limits)
+  and applied to your local configuration without uploading personal data.
+• Optional File Shelf entries remember local file or folder references on the
+  device only; contents stay where you placed them and are never uploaded.
+• The dock reads Windows app metadata and icons to provide app search. Desktop
+  shortcut synchronization can be enabled in App Dock settings.
+• Command Bar & Glass Clipboard provide optional global keyboard shortcuts
+  (Alt+Space for Command Bar, Alt+V for Clipboard History), which can be
+  reconfigured or turned off at any time in General Settings → System.
+• Clipboard History runs 100% locally on your device. Recent clipboard items are
+  kept in memory (RAM-only) for the current session and are never transmitted
+  over any network. Password manager entries and sensitive items marked with
+  Microsoft's standard `ExcludeClipboardContentFromMonitorProcessing` or
+  `CanIncludeInClipboardHistory` clipboard formats are automatically skipped and
+  never recorded.
+• Music reads the active Windows media session. It uses track and artist names,
+  playback state and artwork to display and control that session. Artwork may
+  be cached locally in LocalState/config/native-music-player/art. The Store
+  edition does not sign into a music account or run the optional browser adapter.
+• Control Center and status widgets read relevant device and system information
+  such as volume, connected displays, battery and resource usage. Commands such
+  as changing volume are initiated through the widget.
+• Notification Center (optional in Lumina Pro Desktop Mode) requests Windows
+  notification access (UserNotificationListener) only when you explicitly click
+  to grant access in Desktop Mode settings. Notification titles, message text,
+  app names and app icons are read in memory solely to display local glass
+  banners and the Notification Center on your device, and are never saved to
+  disk or transmitted off your device. Stopping Desktop Mode, losing Pro access
+  or revoking Windows notification permission clears the in-memory notification
+  history and icon cache.
+• Weather defaults to manual city selection (across 32 global presets and up to
+  5 saved cities) when unset and requests Windows
+  location only when you choose “Use my location.” Manual city selection works
+  without granting location access. When you choose “Use my location,” the app
+  checks whether the position is supported on the device and rounds coordinates
+  to two decimal places before sending them to MET Norway, which also receives
+  the IP address used for the request. Device coordinates are kept in memory for
+  the current app session; the latest valid weather forecast (with rounded
+  coordinates and cache expiry metadata) may be cached locally in LocalState so
+  Weather can show your last forecast offline. See MET Norway's terms and
+  privacy information at https://docs.api.met.no/doc/TermsOfService.
+• To show a place name for “Use my location” (for example a ward and city),
+  Weather sends the same rounded coordinates to the OpenStreetMap Foundation's
+  Nominatim service once per location change, which also receives the IP
+  address used for the request. The returned name is kept in memory for the
+  current app session. If you set your own location name in Weather settings,
+  that name is saved locally and no lookup is made. Place data © OpenStreetMap
+  contributors (ODbL). See https://osmfoundation.org/wiki/Privacy_Policy.
+• Diagnostic logs are stored locally under LocalState/logs. They may contain
+  device-specific error messages or local file paths. Review them before sharing
+  them in a public issue or support message.
+
+Network and sharing
+
+Starting with version 0.1.8, Microsoft Store handles optional Lumina Pro
+purchases (`lumina_pro_monthly`, `lumina_pro_yearly`, `lumina_pro`). The app asks
+Windows for the add-on price and entitlement status. Microsoft processes the
+transaction and payment information under its own terms. In version 2.0, new
+and upgrading users receive an automatic 14-day Free Full Pro Trial measured
+locally in LocalState (`config/pro-trial.json`) with no account or payment card
+required; after 14 days, standard MacOS 01 Classic Desktop Mode, core Intelli-hide
+Liquid Glass Dock, Command Bar, Glass Clipboard and starter widgets remain free,
+while the Store entitlement unlocks MacOS 02 Studio Tiling, Pro Dynamic Island /
+OLED Notch features, Glass Notification Center, saved personal layouts, automatic
+monitor layout switching, custom Dock icon packs, and premium widget templates.
+Layouts and optional File Shelf references stay locally on your device. The app
+does not collect payment details.
+
+The Store edition does not send diagnostic logs, notes or listening activity to
+MTD Studio and does not use an analytics service. Microsoft Store manages app
+distribution and updates under Microsoft's applicable terms. When you choose
+to open another application, provider or website, it handles your information
+under its own policies. This notice covers the Store edition. The separately
+distributed source and portable builds may include the optional YouTube Music
+browser integration and a GitHub update check.
+
+Your controls
+
+Manage or hide widgets in Widget Manager and turn desktop shortcut
+synchronization off in App Dock settings. Delete individual notes in Sticky
+Notes. In Weather settings, select a city or “No city selected” to stop using
+device coordinates, or open Windows location settings to change permissions.
+Use “Rename location…” to type your own place name instead of the automatic
+OpenStreetMap lookup. You can revoke Windows notification access at any time
+in Windows Privacy & Security → Notifications settings or turn off Desktop Mode.
+You can reconfigure or disable the Command Bar and Clipboard History shortcuts
+at any time in General Settings → System.
+You can inspect or remove local logs and cached artwork after quitting
+the app. Resetting the app through Windows Settings clears its local data,
+including notes and layout. Back up anything you want to keep before resetting.
+
+Contact
+
+For privacy or support questions, use the project's issue tracker:
+https://github.com/mtruongforwork/lumina-desktop-widgets-support
+Avoid posting personal information in a public issue.
